@@ -1,0 +1,8 @@
+{
+  "name": "SwatConsole2",
+  "version": "0.1.0",
+  "description": "Interactive serial console with variable/function registry, config profiles, and tab completion",
+  "keywords": "console, serial, interactive, variables, config",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

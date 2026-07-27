@@ -1,0 +1,12 @@
+{
+  "name": "SwatConsole",
+  "version": "1.0.0",
+  "description": "Interactive serial console with variable management",
+  "keywords": "console, serial, interactive, variables",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "dependencies": {
+    "SwatSerialHelper": "*",
+    "SwatUtilities": "*"
+  }
+}

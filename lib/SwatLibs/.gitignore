@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+.idea/
+*.elf
+*.bin
+*.hex
+*.map
+*.pyc
+__pycache__/

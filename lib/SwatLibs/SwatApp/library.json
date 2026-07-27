@@ -1,0 +1,12 @@
+{
+  "name": "SwatApp",
+  "version": "1.0.0",
+  "description": "Base application framework with modular feature setup",
+  "keywords": "app, framework, base, modular",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "dependencies": {
+    "SwatSerialHelper": "*",
+    "SwatConsole": "*"
+  }
+}

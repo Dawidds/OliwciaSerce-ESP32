@@ -1,0 +1,8 @@
+{
+  "name": "SwatSerialHelper",
+  "version": "1.0.0",
+  "description": "Serial helper utilities with ANSI colors and table formatting",
+  "keywords": "serial, ansi, console, colors, table",
+  "frameworks": "arduino",
+  "platforms": "*"
+}

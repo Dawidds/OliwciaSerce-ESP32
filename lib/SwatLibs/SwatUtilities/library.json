@@ -1,0 +1,8 @@
+{
+  "name": "SwatUtilities",
+  "version": "1.0.0",
+  "description": "General utility functions and helpers",
+  "keywords": "utilities, helpers",
+  "frameworks": "arduino",
+  "platforms": "*"
+}

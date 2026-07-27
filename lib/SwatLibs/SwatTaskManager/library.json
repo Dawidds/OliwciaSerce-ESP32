@@ -1,0 +1,8 @@
+{
+  "name": "SwatTaskManager",
+  "version": "1.0.0",
+  "description": "Task scheduling and management for ESP32",
+  "keywords": "task, scheduler, manager",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
