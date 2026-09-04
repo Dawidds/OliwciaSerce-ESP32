@@ -6,3 +6,5 @@
 lib/SwatLibs/AI_SUMMARY.md
 compile_commands.json
 .cache/clangd/compile_commands.json
+.vscode/extensions.json
+OliwciaSerce.code-workspace
