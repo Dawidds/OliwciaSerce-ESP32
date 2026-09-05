@@ -21,7 +21,7 @@ typedef uint8_t TaskID;
 extern "C" void vApplicationStackOverflowHook(TaskHandle_t xTask, char* pcTaskName);
 
 // Timer callback for task notification
-void IRAM_ATTR timer_callback(void* arg);
+void timer_callback(void* arg);
 
 // TODO: ADD CUSTOM DELAY() which before and after adjusts the timers
 

@@ -2,7 +2,7 @@
 #include <App.h>
 #include <Config_App.h>
 #include <Helpers.h>
-#include <console.h>
+#include <Console.h>
 
 #ifdef CFG_APP_ENABLE_CONSOLE
 
